@@ -49,7 +49,5 @@ public/          3D city and interface
 ```
 ## 📸 Preview
 
-## 📸 Preview
-
-![Git City Preview](<img width="1600" height="733" alt="gitcity" src="https://github.com/user-attachments/assets/87fbf63a-2ebf-48a5-9f9a-5d96b2b9bba2" />
+!(<img width="1600" height="733" alt="gitcity" src="https://github.com/user-attachments/assets/87fbf63a-2ebf-48a5-9f9a-5d96b2b9bba2" />
 )
