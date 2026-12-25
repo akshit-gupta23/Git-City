@@ -47,3 +47,6 @@ lib/repo.js      cloning, history, file stats
 lib/explain.js   purpose and story for a file
 public/          3D city and interface
 ```
+## 📸 Preview
+
+![Git City Preview]("C:\Users\akshi\Downloads\gitcity.jpeg")
