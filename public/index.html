@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git City</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+</head>
+<body>
+<header>
+  <h1>Git City</h1>
+  <form id="search">
+    <input id="repo" value="github.com/expressjs/express" aria-label="GitHub repository" required>
+    <button>Build city</button>
+    <button type="button" id="tour" disabled>Start tour</button>
+  </form>
+  <p id="status">W A S D to walk, Q and E to go down or up, drag to look, click a building.</p>
+</header>
+<aside id="panel" hidden>
+  <button id="close">Close</button>
+  <h2 id="name"></h2>
+  <div id="body"></div>
+</aside>
+<div id="label"></div>
+<script type="module" src="city.js"></script>
+</body>
+</html>

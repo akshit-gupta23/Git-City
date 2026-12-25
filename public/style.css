@@ -1,0 +1,16 @@
+body { margin: 0; overflow: hidden; font: 15px/1.55 "Trebuchet MS", sans-serif; color: #e6f1ff; }
+canvas { display: block; touch-action: none; }
+header, aside { position: fixed; background: rgba(8,14,32,.85); border: 1px solid #1fd8ff; box-shadow: 0 0 18px rgba(31,216,255,.35); }
+header { top: 12px; left: 12px; padding: 10px 14px; max-width: calc(100% - 56px); }
+h1 { margin: 0 0 6px; font: 700 24px monospace; color: #7ff6ff; }
+form { display: flex; gap: 6px; flex-wrap: wrap; }
+input, button { font: inherit; padding: 6px 10px; border: 1px solid #1fd8ff; }
+input { background: #0b1430; color: #e6f1ff; width: 270px; max-width: 100%; }
+button { background: #1fd8ff; color: #04101c; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+#status { margin: 8px 0 0; }
+aside { right: 12px; bottom: 12px; width: min(380px, calc(100% - 52px)); max-height: 60vh; overflow: auto; padding: 12px; }
+h2 { font-size: 16px; overflow-wrap: anywhere; }
+h3 { font-size: 15px; margin-bottom: 4px; }
+aside p { white-space: pre-wrap; margin-top: 0; }
+#label { position: fixed; pointer-events: none; background: #101c3d; color: #fff; padding: 2px 8px; display: none; }

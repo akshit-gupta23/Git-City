@@ -1,0 +1,9 @@
+{
+  "name": "git-city",
+  "version": "1.0.0",
+  "description": "Walk through any public GitHub repository as a city",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20.12" },
+  "dependencies": { "express": "^4.21.0", "three": "0.160.0" }
+}
